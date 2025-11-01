@@ -1,0 +1,10 @@
+@import "tailwindcss";
+
+/* 전역 배경을 회색 50으로 하고 싶다면,
+   JS에서 body에 className을 주거나, 아래처럼 @apply를 사용하세요. */
+
+/* 선택 1: 레이아웃에서 className="bg-gray-50" 사용 */
+/* 선택 2: 전역 CSS로 적용 (v4도 @apply 지원) */
+html, body {
+  @apply bg-gray-50;
+}

@@ -1,0 +1,25 @@
+{
+  "name": "greeter",
+  "version": "1.0.0",
+  "description": "Sepolia 테스트넷에서 스테이블 토큰을 사용한 간단한 상점 결제 시스템입니다.",
+  "license": "ISC",
+  "type": "commonjs",
+  "scripts": {
+    "compile": "hardhat compile",
+    "clean": "hardhat clean",
+    "deploy:sepolia": "hardhat run scripts/deploy.ts --network sepolia",
+    "test": "echo \"No tests yet\" && exit 0"
+  },
+  "dependencies": {
+    "@openzeppelin/contracts": "^5.4.0",
+    "dotenv": "^16.4.5",
+    "ethers": "^6.15.0"
+  },
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^6.1.0",
+    "@types/node": "^20.11.30",
+    "hardhat": "^2.26.5",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.6.3"
+  }
+}
