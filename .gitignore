@@ -23,3 +23,21 @@
 
 # Hardhat coverage reports
 /coverage
+
+# Node & Next
+greeter/node_modules/
+greeter/webapp/node_modules/
+greeter/webapp/.next/
+
+# Hardhat
+greeter/artifacts/
+greeter/cache/
+greeter/typechain-types/
+greeter/ignition/deployments/
+
+# env
+greeter/.env
+greeter/webapp/.env.local
+
+# misc
+.DS_Store
